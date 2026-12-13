@@ -1,59 +1,15 @@
-# Hey there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+# Matheus Godoi Ribeiro
+Full-Stack Developer (React / TypeScript) — Santos, Brazil · remote worldwide
 
-🚀 Fullstack Developer | 🧠 Lifelong Learner | 🛠️ Building Scalable Solutions
+I build production commerce systems end to end. Most recently I was the primary developer
+of a full e-commerce platform built from scratch: catalog, cart and checkout with
+idempotency keys, purchase failsafes, multiple payment gateways, invoice (NF) issuance,
+load-balanced backend, and a 100% responsive, mobile-first, accessible (ARIA) frontend.
 
----
+Before that: React Native product configurator and cloud backend for an automotive client
+(NDA), and institutional sites/admin dashboards.
 
-👨💻 Tech enthusiast passionate about creating robust web and mobile applications  
-🎮 When not coding, you'll find me exploring virtual worlds  
-☕ Fueled by coffee and clean code practices
+**Stack:** React, Next.js, React Native, TypeScript, Node.js/Bun, PostgreSQL, Redis,
+Docker, GitHub Actions, AWS/GCP.
 
----
-
-### 🛠️ Tech Stack
-
-**Core Technologies**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-
-**Currently Learning**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
----
-
-### 🚀 Expertise
-
-- **Backend Development**: Building RESTful APIs with Node.js
-- **DevOps**: Containerization with Docker 🐳
-- **Quality Assurance**: Test-Driven Development (TDD) enthusiast ✅
-- **Agile Practitioner**: Scrum & Kanban methodologies 📋
-- **Fullstack Integration**: Seamless frontend-backend solutions ⚡
-
----
-
-### 💻 Latest Deploys
-
-- **Fullfiber**: A network provider located in Sorocaba. www.fullfiber.com.br
-- **Força Maior Transporte**: A private transportation service located in Santos. www.forcamaiortransporte.com.br
-
----
-
-### 📚 Education
-
-🎓 Graduated in System Analysis and Development  
-🏫 [Fatec Rubens Lara](https://fatecrl.edu.br) | 2019-2023
-
----
-
-### 📫 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-ribeirosantos/)
-
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+5513992113216)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=MgRibeir0&color=blueviolet&style=flat-square)
+**Portfolio:** https://gendii.xyz · **LinkedIn:** https://www.linkedin.com/in/matheus-ribeirosantos/
