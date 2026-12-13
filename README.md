@@ -7,7 +7,6 @@
 Santos, Brazil · Remote worldwide · English fluent
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-ribeirosantos/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-gendii.xyz-1F3E6E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gendii.xyz)
 
 </div>
 
@@ -51,7 +50,7 @@ I build **production commerce systems end to end** — from database schema to a
 
 ## Currently
 
-- 🌐 Building my portfolio at **[gendii.xyz](https://gendii.xyz)**
+- 🌐 Building my portfolio (coming soon)
 - 🧪 Designing a **Checkout Resilience Lab** — idempotency, gateway fallbacks and failure injection, in public
 - 💼 Open to remote full-stack roles (Brazil/LATAM/worldwide) and English-only roles in Japan
 
