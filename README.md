@@ -20,7 +20,7 @@ I'm a **full-stack product developer** — web, mobile, and the backends behind 
 
 - 🛒 **Flagship: e-commerce platform from scratch** — primary developer of a full marketplace: catalog, search, cart, checkout with **idempotency keys** and **purchase failsafes**, **multiple payment gateways**, invoice (NF) issuance, inventory, coupons, admin panel, load-balanced backend, and a 100% responsive, accessible (ARIA) frontend.
 - 🚗 **Truck configurator for Mercedes-Benz Trucks Brazil** — React Native app + realtime cloud backend, with real-time sync to an Unreal VR showroom.
-- 🏢 **Institutional sites and admin dashboards** for regional providers.
+- 🏢 **Fullfiber** — institutional website after rebranding + React admin dashboard (internet provider in Sorocaba).
 
 ## Tech stack
 
