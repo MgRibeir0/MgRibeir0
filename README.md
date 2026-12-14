@@ -14,11 +14,11 @@ Santos, Brazil · Remote worldwide · English fluent
 
 ## About
 
-I build **production commerce systems end to end** — from database schema to accessible, mobile-first interfaces. I care about the parts users never see: idempotent checkouts, payment failsafes, webhook reconciliation, and systems that stay correct when things go wrong.
+I'm a **full-stack product developer** — web, mobile, and the backends behind them. I've shipped an e-commerce platform built from zero, a realtime product configurator, dashboards, and institutional sites. The thread through all of it: systems that stay correct when things go wrong — idempotent checkouts, payment failsafes, webhook reconciliation, and interfaces that remain accessible and mobile-first.
 
 ## What I've built
 
-- 🛒 **E-commerce platform from scratch** — primary developer of a full marketplace: catalog, search, cart, checkout with **idempotency keys** and **purchase failsafes**, **multiple payment gateways**, invoice (NF) issuance, inventory, coupons, admin panel, load-balanced backend, and a 100% responsive, accessible (ARIA) frontend.
+- 🛒 **Flagship: e-commerce platform from scratch** — primary developer of a full marketplace: catalog, search, cart, checkout with **idempotency keys** and **purchase failsafes**, **multiple payment gateways**, invoice (NF) issuance, inventory, coupons, admin panel, load-balanced backend, and a 100% responsive, accessible (ARIA) frontend.
 - 🚗 **React Native product configurator + cloud backend** for an automotive client (NDA), with real-time sync.
 - 🏢 **Institutional sites and admin dashboards** for regional providers.
 
@@ -58,6 +58,6 @@ I build **production commerce systems end to end** — from database schema to a
 
 <div align="center">
 
-*The best checkout is the one nobody ever has to think about.*
+*The best system is the one nobody ever has to think about.*
 
 </div>
