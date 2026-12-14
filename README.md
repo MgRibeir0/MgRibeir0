@@ -6,7 +6,7 @@
 
 Santos, Brazil · Remote worldwide · English fluent
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-ribeirosantos/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-ribeirosantos/) [![Portfolio](https://img.shields.io/badge/Portfolio-gendii.xyz-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gendii.xyz)
 
 </div>
 
@@ -50,7 +50,7 @@ I'm a **full-stack product developer** — web, mobile, and the backends behind 
 
 ## Currently
 
-- 🌐 Building my portfolio (coming soon)
+- 🌐 Portfolio live at [gendii.xyz](https://gendii.xyz)
 - 🧪 Designing a **Checkout Resilience Lab** — idempotency, gateway fallbacks and failure injection, in public
 - 💼 Open to remote full-stack roles (Brazil/LATAM/worldwide) and English-only roles in Japan
 
